@@ -1,0 +1,8 @@
+datasets
+ragas
+langchain
+langchain-community==0.3.31
+langchain-groq
+langchain-huggingface
+huggingface_hub
+python-dotenv
