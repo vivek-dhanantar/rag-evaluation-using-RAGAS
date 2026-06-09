@@ -1,6 +1,6 @@
 # 📚 RAG Evaluation with RAGAS
 
-A complete, beginner-friendly implementation of **RAG (Retrieval Augmented Generation) evaluation** using the **RAGAS framework** — covering all 7 evaluation metrics with line-by-line explanations using open-source services.
+A complete, beginner-friendly implementation of **RAG (Retrieval Augmented Generation) evaluation** using the **RAGAS framework** — covering all 7 evaluation metrics with line-by-line explanations using open-source services groq API for LLM and Hugging face API for embedding
 
 ---
 
